@@ -11,4 +11,4 @@
 [点我下载~](https://github.com/rivers-sheng/guard-the-blue/releases/download/%E5%AE%88%E6%8A%A4%E8%94%9A%E8%93%9DAPK/default.apk)
 
 ## 📄 开源协议
-本项目基于 Unlicense license 协议开源。
+本项目基于 PolyForm Noncommercial License 1.0.0 协议开源。
